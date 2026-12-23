@@ -43,3 +43,5 @@ Found a bug or missing something? [Open an issue](../../issues/new/choose).
 Copyright © 2026 ZTXk. All rights reserved. See [LICENSE](LICENSE).
 
 **Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.** Minecraft is a trademark of Mojang AB. Astralis does not contain any files of the game. It downloads them from Mojang's servers for players who own it.
+
+Note: The launcher is not released yet. Once released, there will be more informations about how to get it.
