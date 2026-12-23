@@ -1,0 +1,40 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out e-mail addresses, passwords and sign-in codes.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Astralis version
+      description: You find it in Settings.
+      placeholder: 1.6.0
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows, Linux]
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Minecraft version and mod loader
+      placeholder: 1.21.1 with Fabric
+  - type: textarea
+    id: log
+    attributes:
+      label: Output of the game
+      description: If the game crashed, copy its output from the console page.
+      render: text
